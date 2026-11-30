@@ -3,7 +3,7 @@
 import React from 'react';
 import { Gift, Sparkles } from 'lucide-react';
 
-const CRUMBL_URL = "https://giftclick.org/?offer_id=2965&aff_id=200438&source=SAMSCLUBB";
+const CRUMBL_URL = "https://giftclick.org/?offer_id=4592&aff_id=200438&source=SAMI";
 
 const HeroBranding = () => {
   return (
